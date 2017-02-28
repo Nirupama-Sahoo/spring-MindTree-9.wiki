@@ -30,10 +30,10 @@
 
 ## Steps
 
-@EnableJms on Application class
+* @EnableJms on Application class
 * Create two beans in application class
-* Create Listener Container Factory Bean - Servelet capable of listening messages
-* Message converter bean - Serelize message to json
+         * Create Listener Container Factory Bean - Servelet capable of listening messages
+         * Message converter bean - Serelize message to json
 
 ## Configuring Listener
 
